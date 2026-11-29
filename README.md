@@ -3,6 +3,19 @@
 <table>
 <thead><tr><th>数据集名称</th><th>介绍</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>电力场景输电线路断股线缆异常缺陷检测数据集VOC+YOLO格式1703张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmplxZQ==">下载</a></td></tr>
+<tr><td>近红外夜视图像铁路巡检受电弓部件识别受电弓要素识别分割数据集labelme格式1356张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmpltZA==">下载</a></td></tr>
+<tr><td>夜晚行车道路类型识别分割数据集labelme格式2406张9类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmplpaQ==">下载</a></td></tr>
+<tr><td>工业车间起重机吊钩检测数据集VOC+YOLO格式375张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmphpZg==">下载</a></td></tr>
+<tr><td>电力场景输电线损坏散股检测数据集VOC+YOLO格式3947张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmpZyZw==">下载</a></td></tr>
+<tr><td>西红柿番茄植株部位识别番茄生长监测番茄植株形态识别分割数据集labelme格式782张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmpZtag==">下载</a></td></tr>
+<tr><td>无人机视角矿山矿区人员车辆头盔反光衣检测数据集VOC+YOLO格式673张6类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmpZtaQ==">下载</a></td></tr>
+<tr><td>无人机视角航拍矿山矿区施工场景工程机械检测数据集VOC+YOLO格式797张8类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmpZtaA==">下载</a></td></tr>
+<tr><td>地铁路面识别分割数据集labelme格式4357张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmZ9taw==">下载</a></td></tr>
+<tr><td>电力场景输电线路覆冰识别分割数据集labelme格式336张1类别有增强</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmZxvaQ==">下载</a></td></tr>
+<tr><td>电力场景除冰机器人视角输电线路覆冰结冰检测数据集VOC+YOLO格式1200张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmZxvZw==">下载</a></td></tr>
+<tr><td>苹果质检苹果缺陷识别分割数据集lablme格式1133张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmZtwag==">下载</a></td></tr>
+<tr><td>芒果病害识别分割数据集labelme格式98张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmZtqaw==">下载</a></td></tr>
 <tr><td>步行导航实例分割数据集labelme格式9544张6类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmZprbA==">下载</a></td></tr>
 <tr><td>梨子缺陷例质检实例分割数据集labelme格式1178张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmZpraQ==">下载</a></td></tr>
 <tr><td>珍珠粟植株病害识别分割数据集labelme格式5033张9类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmZprZA==">下载</a></td></tr>
