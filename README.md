@@ -3,6 +3,18 @@
 <table>
 <thead><tr><th>数据集名称</th><th>介绍</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>打架姿态估计关键点检测数据集COCO+YOLO格式4609张1类别14关键点有增强</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmp9saA==">下载</a></td></tr>
+<tr><td>田间棉花与杂草检测数据集VOC+YOLO格式1735张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmp9pbQ==">下载</a></td></tr>
+<tr><td>人体姿态估计关键点检测数据集COCO+YOLO格式2400张3类别31关键点</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmp5vbQ==">下载</a></td></tr>
+<tr><td>电力场景电力杆塔及电力线路附属设施识别分割数据集labelme格式3715张9类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmp5uZQ==">下载</a></td></tr>
+<tr><td>水上交通工具水上船只水上运动检测数据集VOC+YOLO格式9960张5类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmp5sZA==">下载</a></td></tr>
+<tr><td>空调检测数据集VOC+YOLO格式2014张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmp1vaA==">下载</a></td></tr>
+<tr><td>城市道路护柱石墩检测数据集VOC+YOLO格式3194张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmp1vZg==">下载</a></td></tr>
+<tr><td>不同类型的钳子类型检测数据集VOC+YOLO格式1351张5类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmp1vZQ==">下载</a></td></tr>
+<tr><td>油罐车作业安全规范检测数据集VOC+YOLO格式1451张5类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmptvZA==">下载</a></td></tr>
+<tr><td>无人机视角航拍城市交通违规停放车辆检测数据集VOC+YOLO格式3263张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmpttaQ==">下载</a></td></tr>
+<tr><td>水面漂浮物固体垃圾废弃物识别分割数据集labelme格式206张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmpptag==">下载</a></td></tr>
+<tr><td>河道死鱼水面区域死鱼识别分割数据集labelme格式391张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmpptZw==">下载</a></td></tr>
 <tr><td>电力场景输电线路断股线缆异常缺陷检测数据集VOC+YOLO格式1703张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmplxZQ==">下载</a></td></tr>
 <tr><td>近红外夜视图像铁路巡检受电弓部件识别受电弓要素识别分割数据集labelme格式1356张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmpltZA==">下载</a></td></tr>
 <tr><td>夜晚行车道路类型识别分割数据集labelme格式2406张9类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmplpaQ==">下载</a></td></tr>
