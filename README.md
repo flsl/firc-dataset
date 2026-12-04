@@ -3,6 +3,20 @@
 <table>
 <thead><tr><th>数据集名称</th><th>介绍</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>电力场景配电线路和电力设备绝缘防护缺陷检测数据集VOC+YOLO格式784张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWm5xtaQ==">下载</a></td></tr>
+<tr><td>线路导线钢丝绳缺陷检测数据集VOC+YOLO格式567张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWm5xtZw==">下载</a></td></tr>
+<tr><td>侧扫声呐人员检测数据集VOC+YOLO格式1033张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWm5xtZQ==">下载</a></td></tr>
+<tr><td>排水口排污口检测数据集VOC+YOLO格式486张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWm5xtZA==">下载</a></td></tr>
+<tr><td>电动车进电梯识别电梯内电瓶车检测数据集VOC+YOLO格式3051张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWm5xsbQ==">下载</a></td></tr>
+<tr><td>空调外机状态缺陷检测数据集VOC+YOLO格式1110张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWm5xsaA==">下载</a></td></tr>
+<tr><td>智慧养殖羊行为检测数据集VOC+YOLO格式2276张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWm5xsZA==">下载</a></td></tr>
+<tr><td>高空抛物高楼坠物检测数据集VOC+YOLO格式788张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWm5txbA==">下载</a></td></tr>
+<tr><td>机场维修工具检测数据集VOC+YOLO格式5518张11类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWm5txaA==">下载</a></td></tr>
+<tr><td>空调外机检测数据集VOC+YOLO格式438张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWm5tvaw==">下载</a></td></tr>
+<tr><td>工业缺陷检测数据集VOC+YOLO格式9583张4类别有增强</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWm5lrZw==">下载</a></td></tr>
+<tr><td>商店品牌标志检测数据集VOC+YOLO格式1797张17类别低分辨率</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWm5dvZw==">下载</a></td></tr>
+<tr><td>排水管道下水管道障碍物堵塞物淤积物检测数据集VOC+YOLO格式381张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWm5duZw==">下载</a></td></tr>
+<tr><td>工作车间安全识别人员穿戴规范检测数据集VOC+YOLO格式2348张7类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWm5ZrbQ==">下载</a></td></tr>
 <tr><td>打架姿态估计关键点检测数据集COCO+YOLO格式4609张1类别14关键点有增强</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmp9saA==">下载</a></td></tr>
 <tr><td>田间棉花与杂草检测数据集VOC+YOLO格式1735张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmp9pbQ==">下载</a></td></tr>
 <tr><td>人体姿态估计关键点检测数据集COCO+YOLO格式2400张3类别31关键点</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWmp5vbQ==">下载</a></td></tr>
