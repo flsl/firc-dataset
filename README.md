@@ -3,6 +3,21 @@
 <table>
 <thead><tr><th>数据集名称</th><th>介绍</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>无人机视角航拍海面水面水母检测数据集VOC+YOLO格式1679张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkp1wbA==">下载</a></td></tr>
+<tr><td>无人机视角航拍河道水面垃圾检测数据集VOC+YOLO格式7453张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkp1wag==">下载</a></td></tr>
+<tr><td>无人机视角河道说明塑料垃圾检测数据集VOC+YOLO格式897张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkp1wZw==">下载</a></td></tr>
+<tr><td>无人机视角河道周边和水面垃圾检测数据集VOC+YOLO格式2170张9类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkpxyaA==">下载</a></td></tr>
+<tr><td>无人机视角航拍玉米田玉米地检测数据集VOC+YOLO格式294张1类别</td><td><a href="https://mbd.pub/o/bread/YZaXkpxvbQ==">下载</a></td></tr>
+<tr><td>电力场景输电线缆识别分割数据集labelme格式1331张1类别</td><td><a href="https://mbd.pub/o/bread/YZaXkpxvZg==">下载</a></td></tr>
+<tr><td>智慧交通公路隧道内车辆事故交通事故检测数据集VOC+YOLO格式777张1类别</td><td><a href="https://mbd.pub/o/bread/YZaXkpxvZQ==">下载</a></td></tr>
+<tr><td>消防通道占用车辆违停检测数据集VOC+YOLO格式329张5类别</td><td><a href="https://mbd.pub/o/bread/YZaXkpttbA==">下载</a></td></tr>
+<tr><td>智慧工地人员安全劳保合规检测安全帽安全带反光衣防护装备检测数据集VOC+YOLO格式1614张10类别</td><td><a href="https://mbd.pub/o/bread/YZaXkppsbQ==">下载</a></td></tr>
+<tr><td>智慧工业晶圆缺陷识别分割数据集labelme格式4531张7类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkphtaA==">下载</a></td></tr>
+<tr><td>铁路异物入侵铁轨轨道障碍物检测数据集VOC+YOLO格式4586张11类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkphrZg==">下载</a></td></tr>
+<tr><td>铁路铁轨异物入侵之植物植被识别分割数据集labelme格式1001张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkphraA==">下载</a></td></tr>
+<tr><td>铁路障碍物异物入侵之木头检测数据集VOC+YOLO格式695张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkphqbQ==">下载</a></td></tr>
+<tr><td>塔式建筑工地高角度工人悬挂建筑材料和起重机吊钩检测数据集VOC+YOLO格式961张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkphpag==">下载</a></td></tr>
+<tr><td>铁路异物入侵铁轨轨道障碍物检测数据集VOC+YOLO格式4586张11类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkphrZg==">下载</a></td></tr>
 <tr><td>电力场景配电线路和电力设备绝缘防护缺陷检测数据集VOC+YOLO格式784张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWm5xtaQ==">下载</a></td></tr>
 <tr><td>线路导线钢丝绳缺陷检测数据集VOC+YOLO格式567张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWm5xtZw==">下载</a></td></tr>
 <tr><td>侧扫声呐人员检测数据集VOC+YOLO格式1033张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaWm5xtZQ==">下载</a></td></tr>
