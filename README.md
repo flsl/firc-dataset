@@ -3,6 +3,19 @@
 <table>
 <thead><tr><th>数据集名称</th><th>介绍</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>百香果病害检测数据集VOC+YOLO格式608张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5dqbQ==">下载</a></td></tr>
+<tr><td>遥感图像电力能源设备基础设施检测数据集VOC+YOLO格式1388张6类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5dpbA==">下载</a></td></tr>
+<tr><td>电力场景工作人员抽烟检测数据集VOC+YOLO格式803张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5dpag==">下载</a></td></tr>
+<tr><td>板栗质检板栗病害检测数据集VOC+YOLO格式3476张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5Zyaw==">下载</a></td></tr>
+<tr><td>饮料瓶盖质检缺陷检测数据集VOC+YOLO格式1499张7类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5ZyZQ==">下载</a></td></tr>
+<tr><td>智慧医疗MRI图像磁共振图像人体全身部位检测数据集VOC+YOLO格式17269张28类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5ZxaA==">下载</a></td></tr>
+<tr><td>电力场景施工工人抽烟检测数据集VOC+YOLO格式199张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5ZwbQ==">下载</a></td></tr>
+<tr><td>螺栓缺失松动检测数据集VOC+YOLO格式493张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5ZwZQ==">下载</a></td></tr>
+<tr><td>工业厂区室内烟雾明火火灾检测数据集VOC+YOLO格式7738张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5ZvZA==">下载</a></td></tr>
+<tr><td>小区楼道杂物堆放物检测数据集VOC+YOLO格式1145张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5ZtaQ==">下载</a></td></tr>
+<tr><td>西瓜叶子病害检测数据集VOC+YOLO格式2335张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5ZsaA==">下载</a></td></tr>
+<tr><td>电力场景电力施工人员抽烟检测数据集VOC+YOLO格式96张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5ZsZw==">下载</a></td></tr>
+<tr><td>电动车入梯电瓶车进电梯检测数据集VOC+YOLO格式8193张5类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXk5ZsZg==">下载</a></td></tr>
 <tr><td>无人机视角航拍海面水面水母检测数据集VOC+YOLO格式1679张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkp1wbA==">下载</a></td></tr>
 <tr><td>无人机视角航拍河道水面垃圾检测数据集VOC+YOLO格式7453张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkp1wag==">下载</a></td></tr>
 <tr><td>无人机视角河道说明塑料垃圾检测数据集VOC+YOLO格式897张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXkp1wZw==">下载</a></td></tr>
