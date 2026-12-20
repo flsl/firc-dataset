@@ -3,6 +3,12 @@
 <table>
 <thead><tr><th>数据集名称</th><th>介绍</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>监控视角交通事故检测数据集VOC+YOLO格式550张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZlpttaA==">下载</a></td></tr>
+<tr><td>智慧消防安全配电箱未上锁箱门敞开隐患检测数据集VOC+YOLO格式175张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZlZ1uaQ==">下载</a></td></tr>
+<tr><td>无人机视角海面水面油污区域识别分割数据集labelme格式252张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaYm5lxZQ==">下载</a></td></tr>
+<tr><td>古建筑墙体墙面缺陷识别分割数据集labelme格式594张5类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaYm5dpbQ==">下载</a></td></tr>
+<tr><td>无人机视角航拍农村和工业土地混合垃圾瓦砾和矿物碎片检测数据集VOC+YOLO格式292张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaYm5ZqZA==">下载</a></td></tr>
+<tr><td>麻将识别检测数据集VOC+YOLO格式1105张42类别有增强</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaYmJZtZg==">下载</a></td></tr>
 <tr><td>电力场景电力设备漏油油污检测数据集VOC+YOLO格式4357张10类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaYl55tbQ==">下载</a></td></tr>
 <tr><td>工业传送带上可回收垃圾分拣废弃物瓶罐盒垃圾检测数据集VOC+YOLO格式2965张28类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaXmJlqaA==">下载</a></td></tr>
 <tr><td>飞机机身覆雪有雪检测数据集VOC+YOLO格式423张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaYl5lqZw==">下载</a></td></tr>
