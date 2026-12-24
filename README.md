@@ -3,6 +3,33 @@
 <table>
 <thead><tr><th>数据集名称</th><th>介绍</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>古籍版画历史文献内容元素识别检测数据集VOC+YOLO格式5426张25类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJxtZg==">下载</a></td></tr>
+<tr><td>眼底影像病灶疾病诊断检测数据集VOC+YOLO格式1218张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJxsaA==">下载</a></td></tr>
+<tr><td>楼梯台阶检测数据集VOC+YOLO格式5437张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJxsZw==">下载</a></td></tr>
+<tr><td>水面垃圾检测数据集VOC+YOLO格式687张7类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJxsZQ==">下载</a></td></tr>
+<tr><td>PCB焊接缺陷检测数据集VOC+YOLO格式288张10类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJxrbQ==">下载</a></td></tr>
+<tr><td>无人机视角建筑物房屋外立面缺陷构件病害检测数据集VOC+YOLO格式2507张15类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJxrbA==">下载</a></td></tr>
+<tr><td>智慧果园葡萄串检测数据集VOC+YOLO格式7294张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJxraQ==">下载</a></td></tr>
+<tr><td>羊部位检测数据集VOC+YOLO格式1680张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJpvZg==">下载</a></td></tr>
+<tr><td>消防设施检测数据集VOC+YOLO格式7723张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJpvZQ==">下载</a></td></tr>
+<tr><td>电子元器件检测数据集VOC+YOLO格式2121张61类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJprbA==">下载</a></td></tr>
+<tr><td>梨树叶子病害检测数据集VOC+YOLO格式3491张5类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJppZg==">下载</a></td></tr>
+<tr><td>食材检测数据集VOC+YOLO格式538张18类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJlxZw==">下载</a></td></tr>
+<tr><td>胸部X光影像病灶疾病诊断检测数据集VOC+YOLO格式2966张13类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJlxaA==">下载</a></td></tr>
+<tr><td>中国道路场景理解道路要素检测数据集VOC+YOLO格式4853张43类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJltaQ==">下载</a></td></tr>
+<tr><td>胸部X光影像病灶疾病诊断检测数据集VOC+YOLO格式2966张13类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJlsaw==">下载</a></td></tr>
+<tr><td>kicadEDA原理图PCB电路图线路图元器件检测数据集VOC+YOLO格式1160张13类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJlsZA==">下载</a></td></tr>
+<tr><td>无人机视角航拍户外地形岩石碎石检测数据集VOC+YOLO格式6257张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJlpZA==">下载</a></td></tr>
+<tr><td>医疗废弃物医疗物品检测数据集VOC+YOLO格式1794张37类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJhxaw==">下载</a></td></tr>
+<tr><td>无人机视角河道巡检各类船只检测数据集VOC+YOLO格式2299张8类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJdqZQ==">下载</a></td></tr>
+<tr><td>无人机视角船舶巡检大船小船检测数据集VOC+YOLO格式1099张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJdqZA==">下载</a></td></tr>
+<tr><td>音乐乐谱音符检测数据集VOC+YOLO格式1700张115类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJxuZw==">下载</a></td></tr>
+<tr><td>监控视角人行横道处及周围行人人员检测数据集VOC+YOLO格式1379张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZl51vaA==">下载</a></td></tr>
+<tr><td>眼科疾病眼挑针睑腺炎针眼麦粒肿检测数据集VOC+YOLO格式300张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZl5xvag==">下载</a></td></tr>
+<tr><td>监控视角人员在岗离岗脱岗工作状态检测数据集VOC+YOLO格式1381张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZl5pvZA==">下载</a></td></tr>
+<tr><td>无人机视角铁路场景下绝缘子类型检测数据集VOC+YOLO格式450张7类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZl5pvZw==">下载</a></td></tr>
+<tr><td>无人机视角水泥罐车混凝土搅拌车检测数据集VOC+YOLO格式1114张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZlptwaA==">下载</a></td></tr>
+<tr><td>水泥罐车混凝土搅拌车检测数据集VOC+YOLO格式2419张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZlptvaQ==">下载</a></td></tr>
 <tr><td>监控视角交通事故检测数据集VOC+YOLO格式550张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZlpttaA==">下载</a></td></tr>
 <tr><td>智慧消防安全配电箱未上锁箱门敞开隐患检测数据集VOC+YOLO格式175张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZlZ1uaQ==">下载</a></td></tr>
 <tr><td>无人机视角海面水面油污区域识别分割数据集labelme格式252张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaYm5lxZQ==">下载</a></td></tr>
