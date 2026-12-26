@@ -3,6 +3,20 @@
 <table>
 <thead><tr><th>数据集名称</th><th>介绍</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>无人机视角滑坡和落石检测数据集VOC+YOLO格式3839张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmZxsZA==">下载</a></td></tr>
+<tr><td>仓储场景钢材及叉车物料检测VOC+YOLO格式1417张5类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmZxrbQ==">下载</a></td></tr>
+<tr><td>渔港车辆装货类型检测数据集VOC+YOLO格式6603张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmZxpbQ==">下载</a></td></tr>
+<tr><td>室内地面障碍物杂物潮湿积水检测数据集VOC+YOLO格式873张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmZtsbQ==">下载</a></td></tr>
+<tr><td>淡水鱼检测数据集VOC+YOLO格式10000张10类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmZtsaw==">下载</a></td></tr>
+<tr><td>智慧交通道路标线类别识别实线虚线分隔线labelme格式367张6类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmZhsbQ==">下载</a></td></tr>
+<tr><td>中国象棋棋盘棋子检测VOC+YOLO格式221张8类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmZhsZw==">下载</a></td></tr>
+<tr><td>土壤类型检测数据集VOC+YOLO格式302张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmZhqbA==">下载</a></td></tr>
+<tr><td>无人机视角工地地表覆盖与施工场景裸土防尘网土方作业识别分割数据集labelme格式2894张14类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmZdrbA==">下载</a></td></tr>
+<tr><td>螺母损伤螺母缺陷检测数据集VOC+YOLO格式5880张8类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmZdpaw==">下载</a></td></tr>
+<tr><td>电焊场景焊接防护装备检测数据集VOC+YOLO格式799张8类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJ5wag==">下载</a></td></tr>
+<tr><td>电焊场景焊接安全防护人员焊接设备火花检测数据集VOC+YOLO格式2456张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJ5wZw==">下载</a></td></tr>
+<tr><td>油罐车实例分割数据集labelme格式1104张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJ1tZQ==">下载</a></td></tr>
+<tr><td>盆栽番茄西红柿叶子生长状态识别成树叶幼叶分割数据集labelme格式298张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJ1saw==">下载</a></td></tr>
 <tr><td>古籍版画历史文献内容元素识别检测数据集VOC+YOLO格式5426张25类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJxtZg==">下载</a></td></tr>
 <tr><td>眼底影像病灶疾病诊断检测数据集VOC+YOLO格式1218张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJxsaA==">下载</a></td></tr>
 <tr><td>楼梯台阶检测数据集VOC+YOLO格式5437张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmJxsZw==">下载</a></td></tr>
