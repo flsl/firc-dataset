@@ -3,6 +3,14 @@
 <table>
 <thead><tr><th>数据集名称</th><th>介绍</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>电力场景绝缘子悬垂线夹耐张线夹缺陷识别分割数据集labelme格式817张8类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZm5xqZQ==">下载</a></td></tr>
+<tr><td>电力场景悬垂线夹锈蚀识别分割数据集labelme格式132张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZm5tybQ==">下载</a></td></tr>
+<tr><td>工地仓库木制托盘识别分割数据集labelme格式2434张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZm5hqaQ==">下载</a></td></tr>
+<tr><td>仓库杂物堆放检测数据集VOC+YOLO格式397张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmZ1yZw==">下载</a></td></tr>
+<tr><td>智慧交通城市道路路面抛洒物异物障碍物检测数据集VOC+YOLO格式2637张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmZ1vbA==">下载</a></td></tr>
+<tr><td>电焊场景动火作业监管焊接规范火花电焊面具焊枪电焊服检测数据集VOC+YOLO格式7378张7类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmZxwaw==">下载</a></td></tr>
+<tr><td>无人机视角工地建材堆放检测数据集VOC+YOLO格式1259张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmZ5tbA==">下载</a></td></tr>
+<tr><td>无人机视角工地遮盖布防尘网检测数据集VOC+YOLO格式1406张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmZ1xZA==">下载</a></td></tr>
 <tr><td>无人机视角滑坡和落石检测数据集VOC+YOLO格式3839张2类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmZxsZA==">下载</a></td></tr>
 <tr><td>仓储场景钢材及叉车物料检测VOC+YOLO格式1417张5类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmZxrbQ==">下载</a></td></tr>
 <tr><td>渔港车辆装货类型检测数据集VOC+YOLO格式6603张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZmZxpbQ==">下载</a></td></tr>
