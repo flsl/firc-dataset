@@ -3,6 +3,15 @@
 <table>
 <thead><tr><th>数据集名称</th><th>介绍</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>黄瓜叶子害虫虫害检测数据集VOC+YOLO格式1060张5类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaakphsbQ==">下载</a></td></tr>
+<tr><td>电力场景线路散股断股异物鸟巢检测数据集VOC+YOLO格式1619张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaakpdsaA==">下载</a></td></tr>
+<tr><td>公路隧道照明灯亮灭状态检测数据集VOC+YOLO格式736张2类别有增强</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaakpZtZQ==">下载</a></td></tr>
+<tr><td>情绪识别分类数据集9006张7类别有增强灰度图</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZm59vaQ==">下载</a></td></tr>
+<tr><td>狗狗皮肤病分类数据集5024张11类别有增强</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZm59vZw==">下载</a></td></tr>
+<tr><td>南瓜叶子叶片病害识别分类数据集1999张5类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZm55wZw==">下载</a></td></tr>
+<tr><td>肾脏病变诊断识别肿瘤囊肿结石分类数据集9568张4类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZm55vaA==">下载</a></td></tr>
+<tr><td>各种坚果类型坚果种类分类数据集2200张11类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZm55ubQ==">下载</a></td></tr>
+<tr><td>花生叶子叶片病害分类数据集11322张6类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZm55rZg==">下载</a></td></tr>
 <tr><td>电力场景绝缘子悬垂线夹耐张线夹缺陷识别分割数据集labelme格式817张8类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZm5xqZQ==">下载</a></td></tr>
 <tr><td>电力场景悬垂线夹锈蚀识别分割数据集labelme格式132张3类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZm5tybQ==">下载</a></td></tr>
 <tr><td>工地仓库木制托盘识别分割数据集labelme格式2434张1类别</td><td>无</td><td><a href="https://mbd.pub/o/bread/YZaZm5hqaQ==">下载</a></td></tr>
